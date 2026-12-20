@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sipemalasofficialll_gif.twa",
+    "sha256_cert_fingerprints": ["9A:AB:B2:31:6B:E5:04:28:94:F0:FE:36:88:5E:4C:C9:58:D1:48:83:62:1A:3B:4B:85:78:51:71:09:F4:58:B1"]
+  }
+}]
